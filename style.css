@@ -1,0 +1,276 @@
+/* ===== Global ===== */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    color: #333;
+}
+
+/* ===== Home Page Background ===== */
+.home-bg {
+    background: url("../image/php-image.jpg") no-repeat center center fixed;
+    background-size: cover;
+    min-height: 100vh;
+}
+
+/* ===== Login Page Background ===== */
+.login-bg {
+    background: url("../image/login.jpg") no-repeat center center fixed;
+    background-size: cover;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ===== Login Form Box ===== */
+.login-form {
+    width: 350px;
+    padding: 25px;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.4);
+    backdrop-filter: blur(10px);
+    text-align: center;
+}
+
+.login-form h2 {
+    color: white;
+    margin-bottom: 20px;
+}
+
+.login-form input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+}
+
+.login-form button {
+    width: 100%;
+    padding: 12px;
+    background: #3498db;
+    border: none;
+    color: white;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.login-form button:hover {
+    background: #2980b9;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+    background: rgba(44, 62, 80, 0.85);
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.navbar a, .navbar span {
+    color: white;
+    margin-right: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.navbar a:hover {
+    text-decoration: underline;
+}
+
+/* ===== Container (Home Page Box) ===== */
+.container {
+    padding: 20px;
+    max-width: 900px;
+    margin: auto;
+    background-color: white;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+/* Inputs & Textarea */
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+/* Buttons */
+button, .button {
+    background: #3498db;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+button:hover, .button:hover {
+    background: #2980b9;
+}
+
+/* Table Styling */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 20px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+th {
+    background-color: #3498db;
+    color: white;
+}
+tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* Headings */
+h2 {
+    color: #2c3e50;
+}
+
+/* Links */
+a {
+    color: #3498db;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+    .login-form {
+        width: 90%;
+    }
+}
+/* ===== Register Page Background ===== */
+.register-bg {
+    background: url("../image/register.jpg") no-repeat center center fixed;
+    background-size: cover;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ===== Register Form Box ===== */
+.register-form {
+    width: 380px;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.18);
+    backdrop-filter: blur(12px);
+    border-radius: 14px;
+    box-shadow: 0 0 18px rgba(0,0,0,0.45);
+    text-align: center;
+    animation: popIn 0.8s ease-in-out;
+}
+
+.register-form h2 {
+    color: white;
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+/* Inputs */
+.register-form input {
+    width: 100%;
+    padding: 12px;
+    margin: 12px 0;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+    background: rgba(255,255,255,0.85);
+}
+
+/* Button */
+.register-form button {
+    width: 100%;
+    padding: 12px;
+    background: #27ae60;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.register-form button:hover {
+    background: #1e8449;
+}
+
+/* Success message */
+.success-msg {
+    margin-top: 15px;
+    color: #2ecc71;
+    font-weight: bold;
+    text-align: center;
+    background: rgba(255,255,255,0.3);
+    padding: 8px;
+    border-radius: 6px;
+}
+
+/* Animation */
+@keyframes popIn {
+    from { opacity: 0; transform: scale(0.7); }
+    to { opacity: 1; transform: scale(1); }
+}
+/* ===== Register Page Background ===== */
+.register-bg {
+    background: url("../image/register.jpg") no-repeat center center fixed;
+    background-size: cover;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ===== Register Form Box ===== */
+.register-form {
+    width: 350px;
+    padding: 25px;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.4);
+    backdrop-filter: blur(10px);
+    text-align: center;
+}
+.register-form h2 {
+    color: white;
+    margin-bottom: 20px;
+}
+.register-form input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: none;
+}
+.register-form button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    background: #3498db;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
